@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Вопрос</title>
+
+<style>
+body {
+    background-image: url('background2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+#yes {
+    padding: 15px 30px;
+    font-size: 20px;
+    margin: 10px;
+}
+
+#no {
+    position: absolute;
+    padding: 15px 30px;
+    font-size: 20px;
+}
+</style>
+</head>
+<body>
+
+<img src="stiker.webp" alt="Стикер" width="250">
+<p>ГАЗ ГУЛЯТЬ?</p>
+
+<button id="yes" onclick="alert('ТА НУ ТЫ КЛЯНИСЬ ДУМАЛ НЕТ НАЖМЕШЬ')">Да</button>
+<button id="no">Нет</button>
+
+<script>
+const noBtn = document.getElementById("no");
+
+noBtn.addEventListener("mouseover", () => {
+    const maxX = window.innerWidth - noBtn.offsetWidth;
+    const maxY = window.innerHeight - noBtn.offsetHeight;
+
+    const x = Math.random() * maxX;
+    const y = Math.random() * maxY;
+
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+});
+</script>
+
+</body>
+</html>

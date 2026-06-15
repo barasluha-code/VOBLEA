@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Главная</title>
+
+<style>
+body {
+    background-image: url('background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.content {
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.center-image {
+    width: 300px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.center-image:hover {
+    transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+
+<div class="content">
+    <h1>Нажми на Supreme</h1>
+
+    <a href="page2.html">
+        <img src="button.jpg" alt="Supreme" class="center-image">
+    </a>
+</div>
+
+</body>
+</html>
